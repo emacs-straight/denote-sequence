@@ -461,7 +461,8 @@ Author/maintainer
 
 Contributions to code or the manual
      Ashton Wiersdorf, Claudio Migliorelli, Kierin Bell, Nicolas Semrau,
-     Rory Molinari, Peter Prevos, alan-w-255, juh, liyingzhi, nescias.
+     Rory Molinari, Peter Prevos, alan-w-255, juh, jwayston, liyingzhi,
+     nescias.
 
 Ideas and/or user feedback
      Alex Carney, Mirko Hernandez.
@@ -1042,11 +1043,11 @@ Node: GNU ELPA package16442
 Node: Manual installation17018
 Node: Sample configuration17829
 Node: Acknowledgements18940
-Node: GNU Free Documentation License19474
-Node: Indices44640
-Node: Function index44822
-Node: Variable index47337
-Node: Concept index47677
+Node: GNU Free Documentation License19489
+Node: Indices44655
+Node: Function index44837
+Node: Variable index47352
+Node: Concept index47692
 
 End Tag Table
 
